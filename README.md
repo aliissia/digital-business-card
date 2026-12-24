@@ -1,37 +1,15 @@
 # Digital Business Card
 
-A personal digital business card built with HTML and CSS.
+A single-page introduction to my interests in Python, system administration and cybersecurity. The card brings my profile links together in one place.
 
-The website introduces my professional interests in IT,
-system administration, Python and cybersecurity.
+## View locally
 
-## Features
+Download the repository as a ZIP and extract it, or clone it with Git. Open `index.html` in a browser. No build step is required. Google Fonts loads Caveat and Montserrat over the internet.
 
-- Personal introduction
-- Social media links
-- Custom logo
-- Google Fonts integration
+## Customize the card
 
-## Technologies
+- Edit the introduction and links in `index.html`. Update both the link text and its destination.
+- Change the layout and typography in `style.css`.
+- Replace `savage_logo.png` or change the image path in the HTML.
 
-- HTML5
-- CSS3
-- Google Fonts
-
-## Project Structure
-
-- `index.html` — Main webpage
-- `style.css` — Website styling
-- `savage_logo.png` — Logo
-- `README.md` — Project documentation
-
-## Getting Started
-
-1. Clone the repository.
-2. Open `index.html` in your browser.
-
-No additional dependencies are required.
-
-## Author
-
-[Alissia](https://github.com/aliissia)
+[GitHub profile](https://github.com/aliissia)
